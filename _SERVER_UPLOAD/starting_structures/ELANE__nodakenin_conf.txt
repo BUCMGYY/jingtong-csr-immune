@@ -1,0 +1,12 @@
+receptor = receptors_pdbqt/ELANE.pdbqt
+ligand = ligands_pdbqt/nodakenin.pdbqt
+center_x = 20.5
+center_y = 11.51
+center_z = 11.3
+size_x = 26.7
+size_y = 22.0
+size_z = 23.9
+exhaustiveness = 16
+num_modes = 9
+energy_range = 4
+seed = 42
